@@ -27,7 +27,7 @@ const pricingPlans = [
     price: "45 000 FCFA",
     description: "Pour dynamiser vos réseaux",
     features: [
-      "18 visuels IA professionnels",
+      "20 visuels IA professionnels",
       "4 styles créatifs (studio, extérieur, ambiance urbaine, décor naturel)",
       "Intégration discrète de votre logo ou nom de marque sur chaque image",
     ],
@@ -42,7 +42,7 @@ const pricingPlans = [
     price: "90 000 FCFA",
     description: "Pour une collection complète",
     features: [
-      "35 visuels IA haute définition",
+      "40 visuels IA haute définition",
       "6 variations de style (saisons, couleurs, décors thématiques)",
       "Ajustement précis des couleurs pour correspondre à votre identité visuelle",
     ],
@@ -56,7 +56,7 @@ const pricingPlans = [
     price: "25 000 FCFA",
     description: "Mettre l'accent sur un article phare",
     features: [
-      "12 visuels hyper-réalistes d'un produit de votre choix",
+      "15 visuels hyper-réalistes d'un produit de votre choix",
       "3 ambiances premium (fond luxueux, lumière naturelle, style magazine)",
       "Recadrages multiples (portrait, paysage, carré) pour tous les réseaux",
     ],
@@ -70,7 +70,7 @@ const pricingPlans = [
     period: "/ mois",
     description: "Présence continue et cohérente",
     features: [
-      "40 visuels IA par mois (10 par semaine)",
+      "45 visuels IA par mois (10 par semaine)",
       "Styles variés selon les tendances et les saisons",
       "Réunion rapide chaque semaine pour ajuster les besoins",
       "Livraison de 10 photos tous les 3 jours",
