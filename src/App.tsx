@@ -86,25 +86,25 @@ const pricingPlans = [
 const showcaseImages = [
   {
     id: "1",
-    src: "/images/Gemini Generated Image.png",
+    src: "/images/my_image-1.png",
     alt: "Image générée par IA - Gemini",
     title: "Génération IA Gemini",
   },
   {
     id: "2",
-    src: "/images/Gemini Generated Image (2).png",
+    src: "/images/my_image-2.png",
     alt: "Image générée par IA - Style moderne",
     title: "Style Moderne",
   },
   {
     id: "3",
-    src: "/images/Gemini Generated Image (3).png",
+    src: "/images/my_image-3.png",
     alt: "Image générée par IA - Design élégant",
     title: "Design Élégant",
   },
   {
     id: "4",
-    src: "/images/Gemini Generated Image (15).png",
+    src: "/images/my_image-4.png",
     alt: "Image générée par IA - Créativité",
     title: "Créativité IA",
   },
@@ -128,7 +128,7 @@ const showcaseImages = [
   },
   {
     id: "8",
-    src: "/images/Google Gemini Generated Image (1).png",
+    src: "/images/my_image-1.png",
     alt: "Image générée par Google Gemini",
     title: "Google Gemini",
   },
@@ -177,7 +177,7 @@ export default function App() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             <div className="relative rounded-xl overflow-hidden shadow-lg">
               <ImageWithFallback
-                src="/images/Frame 5.jpg"
+                src="/images/my_image-1.png"
                 alt="IA génération d'images produit"
                 className="w-full h-64 object-cover"
               />
@@ -189,7 +189,7 @@ export default function App() {
 
             <div className="relative rounded-xl overflow-hidden shadow-lg">
               <ImageWithFallback
-                src="/images/Frame 8.jpg"
+                src="/images/my_image-2.png"
                 alt="Studio de design produit"
                 className="w-full h-64 object-cover"
               />
@@ -201,7 +201,7 @@ export default function App() {
 
             <div className="relative rounded-xl overflow-hidden shadow-lg">
               <ImageWithFallback
-                src="/images/Frame 7.jpg"
+                src="/images/my_image-6.png"
                 alt="Studio de design produit"
                 className="w-full h-64 object-cover"
               />
@@ -213,7 +213,7 @@ export default function App() {
 
             <div className="relative rounded-xl overflow-hidden shadow-lg">
               <ImageWithFallback
-                src="/images/Frame 6.jpg"
+                src="/images/my_image-7.png"
                 alt="Studio de design produit"
                 className="w-full h-64 object-cover"
               />
